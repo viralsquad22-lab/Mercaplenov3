@@ -1,0 +1,277 @@
+/* 🟢 src/styles/crudU.css 
+   Propósito: Estilos específicos para la vista del CRUD de Usuarios.
+*/
+
+/* === CONTENEDOR PRINCIPAL === */
+.crud-container {
+  display: flex;
+  min-height: 100vh;
+  background: var(--color-fondo-base);
+  font-family: 'Inter', sans-serif;
+}
+
+/* ==================================== SIDEBAR ==================================== */
+.sidebar {
+  width: 280px;
+  background: var(--color-texto-principal);
+  color: var(--color-fondo-base);
+  padding: 24px;
+  border-right: 1px solid var(--color-borde);
+}
+
+.sidebar-header {
+  margin-bottom: 32px;
+}
+
+.sidebar-header h2 {
+  margin: 0;
+  font-size: 20px;
+  font-family: 'Inter', sans-serif;
+}
+
+.nav-link {
+  display: block;
+  padding: 12px 16px;
+  margin-bottom: 8px;
+  color: var(--color-fondo-base);
+  text-decoration: none;
+  border-radius: 0;
+  border: 1px solid transparent;
+  font-family: 'Inter', sans-serif;
+}
+
+.nav-link:hover {
+  background: var(--color-secundario);
+  color: var(--color-texto-principal);
+}
+
+.nav-link.active {
+  background: var(--color-acento);
+  border-color: var(--color-acento);
+}
+
+.btn-logout {
+  background: var(--color-acento);
+  color: var(--color-fondo-base);
+  border: 1px solid var(--color-borde);
+  border-radius: 0;
+  padding: 12px 16px;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  width: 100%;
+}
+
+.btn-logout:hover {
+  opacity: 0.9;
+}
+
+/* ==================================== CONTENIDO PRINCIPAL ==================================== */
+.contenido {
+  flex: 1;
+  margin-left: 280px;
+  padding: 40px;
+}
+
+.formulario-section {
+  background: var(--color-fondo-base);
+  border: 1px solid var(--color-borde);
+  border-radius: 0;
+  padding: 32px;
+  margin-bottom: 32px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.formulario-section h3 {
+  margin: 0 0 24px;
+  font-size: 24px;
+  font-family: 'Inter', sans-serif;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--color-texto-principal);
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--color-borde);
+  border-radius: 0;
+  background: var(--color-fondo-base);
+  font-family: 'Inter', sans-serif;
+}
+
+.btn-guardar {
+  background: var(--color-exito);
+  color: var(--color-fondo-base);
+  border: 1px solid var(--color-borde);
+  border-radius: 0;
+  padding: 12px 24px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+}
+
+.btn-guardar:hover {
+  opacity: 0.9;
+}
+
+.tabla-section {
+  background: var(--color-fondo-base);
+  border: 1px solid var(--color-borde);
+  border-radius: 0;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.tabla-section h3 {
+  margin: 0;
+  padding: 24px;
+  background: var(--color-secundario);
+  color: var(--color-texto-principal);
+  font-size: 20px;
+  font-family: 'Inter', sans-serif;
+}
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.thead-row {
+  background: var(--color-secundario);
+}
+
+.th {
+  color: var(--color-texto-principal);
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--color-borde);
+  font-family: 'Inter', sans-serif;
+}
+
+.td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--color-borde);
+  font-family: 'Inter', sans-serif;
+}
+
+.tbody-row:hover {
+  background: var(--color-secundario);
+}
+
+.btn-modificar {
+  background: var(--color-acento);
+  color: var(--color-fondo-base);
+  border: 1px solid var(--color-borde);
+  padding: 8px 16px;
+  border-radius: 0;
+  margin-right: 8px;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+}
+
+.btn-eliminar {
+  background: var(--color-acento);
+  color: var(--color-fondo-base);
+  border: 1px solid var(--color-borde);
+  padding: 8px 16px;
+  border-radius: 0;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+}
+
+.badge {
+  padding: 6px 14px;
+  border-radius: 0;
+  font-size: 12px;
+  color: var(--color-fondo-base);
+}
+
+.badge.admin { background: var(--color-acento); }
+.badge.empleado { background: var(--color-acento); }
+.badge.cliente { background: var(--color-exito); }
+
+.toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 16px 24px;
+  color: var(--color-fondo-base);
+  border-radius: 0;
+  font-weight: 600;
+  z-index: 2000;
+  font-family: 'Inter', sans-serif;
+}
+
+.toast.success { background: var(--color-exito); }
+.toast.error { background: var(--color-acento); }
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: var(--color-fondo-base);
+  border-radius: 0;
+  width: 500px;
+  padding: 30px;
+  border: 1px solid var(--color-borde);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Usamos las media queries */
+@media (max-width: 1024px) { 
+  .contenido {
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid var(--color-borde);
+  }
+}
+@media (max-width: 768px) { 
+  .crud-container {
+    flex-direction: column;
+  }
+
+  .contenido {
+    margin-left: 0;
+  }
+
+  .formulario-section,
+  .tabla-section {
+    margin-bottom: 20px;
+  }
+}
+@media (max-width: 480px) { 
+  .contenido {
+    padding: 16px;
+  }
+
+  .formulario-section,
+  .tabla-section {
+    padding: 16px;
+  }
+
+  .btn-guardar {
+    width: 100%;
+  }
+}

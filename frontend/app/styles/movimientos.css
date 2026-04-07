@@ -1,0 +1,353 @@
+.movimientos-container {
+  padding: 30px;
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  min-height: 100vh;
+}
+
+.movimientos-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.movimientos-header h1 {
+  margin: 0;
+  color: #333;
+  font-size: 32px;
+}
+
+.movimiento-form {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.movimiento-form h2 {
+  color: #00f2fe;
+  margin-top: 0;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.form-row-full {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.form-row input,
+.form-row select,
+.form-row-full textarea {
+  padding: 12px 15px;
+  border: 2px solid #eee;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.form-row input:focus,
+.form-row select:focus,
+.form-row-full textarea:focus {
+  border-color: #00f2fe;
+  box-shadow: 0 0 0 3px rgba(0, 242, 254, 0.1);
+  outline: none;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+  justify-content: flex-end;
+}
+
+.btn-primary {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 242, 254, 0.3);
+}
+
+.btn-save {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  background: #27ae60;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.btn-save:hover {
+  background: #229954;
+}
+
+.btn-cancel {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  background: #e74c3c;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.btn-cancel:hover {
+  background: #c0392b;
+}
+
+.btn-edit {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  background: #3498db;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.btn-delete {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  background: #e74c3c;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.movimientos-table-wrapper {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  overflow-x: auto;
+}
+
+.movimientos-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.movimientos-table thead {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  color: white;
+  font-weight: 600;
+  text-align: left;
+}
+
+.movimientos-table th {
+  padding: 18px;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.movimientos-table tbody tr {
+  border-bottom: 1px solid #eee;
+  transition: background 0.3s ease;
+}
+
+.movimientos-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.movimientos-table tbody tr.tipo-entrada {
+  border-left: 4px solid #27ae60;
+}
+
+.movimientos-table tbody tr.tipo-salida {
+  border-left: 4px solid #e74c3c;
+}
+
+.movimientos-table tbody tr.tipo-ajuste {
+  border-left: 4px solid #f39c12;
+}
+
+.movimientos-table tbody tr.tipo-transferencia {
+  border-left: 4px solid #3498db;
+}
+
+.movimientos-table td {
+  padding: 15px 18px;
+  font-size: 13px;
+  color: #333;
+}
+
+.id-cell {
+  font-weight: 600;
+  color: #00f2fe;
+  min-width: 50px;
+}
+
+.producto-cell {
+  font-weight: 600;
+  color: #333;
+  min-width: 150px;
+}
+
+.tipo-badge {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 12px;
+  display: inline-block;
+  min-width: 120px;
+  text-align: center;
+}
+
+.cantidad-cell {
+  font-weight: 700;
+  text-align: center;
+  padding: 8px 12px;
+  border-radius: 6px;
+  min-width: 70px;
+}
+
+.cantidad-cell.positivo {
+  color: #27ae60;
+  background: #d4edda;
+}
+
+.cantidad-cell.negativo {
+  color: #e74c3c;
+  background: #f8d7da;
+}
+
+.origen-cell {
+  color: #555;
+  min-width: 100px;
+}
+
+.fecha-cell {
+  color: #7f8c8d;
+  font-weight: 500;
+  min-width: 100px;
+}
+
+.referencia-badge {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 12px;
+  display: inline-block;
+  min-width: 80px;
+  text-align: center;
+}
+
+.usuario-cell {
+  color: #555;
+  min-width: 120px;
+  font-size: 12px;
+}
+
+.nota-cell {
+  color: #7f8c8d;
+  min-width: 150px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 200px;
+}
+
+.acciones-cell {
+  display: flex;
+  gap: 8px;
+  min-width: 80px;
+}
+
+.stats-divider {
+  display: flex;
+  gap: 30px;
+  background: white;
+  padding: 20px 30px;
+  border-radius: 12px;
+  margin-top: 30px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  flex-wrap: wrap;
+}
+
+.stats-divider p {
+  margin: 0;
+  color: #555;
+  font-weight: 500;
+}
+
+.stats-divider strong {
+  color: #00f2fe;
+  font-size: 18px;
+}
+
+.loading {
+  background: white;
+  padding: 40px;
+  text-align: center;
+  border-radius: 12px;
+  font-size: 18px;
+  color: #00f2fe;
+}
+
+@media (max-width: 768px) {
+  .movimientos-container {
+    padding: 15px;
+  }
+
+  .movimientos-header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .movimientos-header h1 {
+    font-size: 24px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .movimientos-table-wrapper {
+    font-size: 12px;
+  }
+
+  .movimientos-table th,
+  .movimientos-table td {
+    padding: 10px;
+  }
+
+  .stats-divider {
+    flex-direction: column;
+    gap: 15px;
+  }
+}

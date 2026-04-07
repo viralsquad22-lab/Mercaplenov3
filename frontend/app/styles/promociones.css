@@ -1,0 +1,322 @@
+.promociones-container {
+  padding: 30px;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  min-height: 100vh;
+}
+
+.promociones-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.promociones-header h1 {
+  margin: 0;
+  color: #333;
+  font-size: 32px;
+}
+
+.promocion-form {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.promocion-form h2 {
+  color: #f5576c;
+  margin-top: 0;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.form-row-full {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.form-row input,
+.form-row select,
+.form-row-full textarea {
+  padding: 12px 15px;
+  border: 2px solid #eee;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.form-row input:focus,
+.form-row select:focus,
+.form-row-full textarea:focus {
+  border-color: #f5576c;
+  box-shadow: 0 0 0 3px rgba(245, 87, 108, 0.1);
+  outline: none;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+  justify-content: flex-end;
+}
+
+.btn-primary {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(245, 87, 108, 0.3);
+}
+
+.btn-save {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  background: #27ae60;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.btn-save:hover {
+  background: #229954;
+}
+
+.btn-cancel {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  background: #e74c3c;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.btn-cancel:hover {
+  background: #c0392b;
+}
+
+.btn-edit {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  background: #3498db;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.btn-delete {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  background: #e74c3c;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.promociones-table-wrapper {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  overflow-x: auto;
+}
+
+.promociones-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.promociones-table thead {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  font-weight: 600;
+  text-align: left;
+}
+
+.promociones-table th {
+  padding: 18px;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.promociones-table tbody tr {
+  border-bottom: 1px solid #eee;
+  transition: background 0.3s ease;
+}
+
+.promociones-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.promociones-table tbody tr.vigente {
+  border-left: 4px solid #27ae60;
+}
+
+.promociones-table tbody tr.vencida {
+  opacity: 0.7;
+}
+
+.promociones-table td {
+  padding: 15px 18px;
+  font-size: 13px;
+  color: #333;
+}
+
+.id-cell {
+  font-weight: 600;
+  color: #f5576c;
+  min-width: 50px;
+}
+
+.codigo-badge {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 12px;
+  display: inline-block;
+  min-width: 80px;
+  text-align: center;
+}
+
+.descripcion-cell {
+  color: #555;
+  min-width: 200px;
+}
+
+.descuento-cell {
+  font-weight: 600;
+  color: #27ae60;
+  background: #d4edda;
+  padding: 6px 12px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.usos-cell {
+  text-align: center;
+  font-weight: 600;
+  color: #3498db;
+}
+
+.estado {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.estado-activo {
+  background: #d4edda;
+  color: #155724;
+}
+
+.estado-inactivo {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.acciones-cell {
+  display: flex;
+  gap: 8px;
+  min-width: 80px;
+}
+
+.stats-divider {
+  display: flex;
+  gap: 30px;
+  background: white;
+  padding: 20px 30px;
+  border-radius: 12px;
+  margin-top: 30px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  flex-wrap: wrap;
+}
+
+.stats-divider p {
+  margin: 0;
+  color: #555;
+  font-weight: 500;
+}
+
+.stats-divider strong {
+  color: #f5576c;
+  font-size: 18px;
+}
+
+.loading {
+  background: white;
+  padding: 40px;
+  text-align: center;
+  border-radius: 12px;
+  font-size: 18px;
+  color: #f5576c;
+}
+
+@media (max-width: 768px) {
+  .promociones-container {
+    padding: 15px;
+  }
+
+  .promociones-header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .promociones-header h1 {
+    font-size: 24px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .promociones-table-wrapper {
+    font-size: 12px;
+  }
+
+  .promociones-table th,
+  .promociones-table td {
+    padding: 10px;
+  }
+
+  .stats-divider {
+    flex-direction: column;
+    gap: 15px;
+  }
+}

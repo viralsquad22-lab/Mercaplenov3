@@ -1,0 +1,296 @@
+/* Análisis de Clientes */
+.clients-analytics {
+  padding: 30px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.analytics-header {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #2c3e50;
+}
+
+.analytics-header h1 {
+  font-size: 2.5em;
+  margin: 0;
+  font-weight: 700;
+}
+
+.analytics-header p {
+  font-size: 1.1em;
+  color: #7f8c8d;
+  margin: 10px 0 0 0;
+}
+
+.clients-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-size: 1.5em;
+  color: #2c3e50;
+}
+
+/* Metrics Grid (KPIs) */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.metric-card {
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: white;
+}
+
+.metric-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.metric-card.teal {
+  background: linear-gradient(135deg, #4ECDC4, #44A08D);
+}
+
+.metric-card.blue {
+  background: linear-gradient(135deg, #45B7D1, #2E86AB);
+}
+
+.metric-card.orange {
+  background: linear-gradient(135deg, #FFA07A, #FF7B54);
+}
+
+.metric-card.purple {
+  background: linear-gradient(135deg, #A78BFA, #7C3AED);
+}
+
+.metric-card.green {
+  background: linear-gradient(135deg, #6EE7B7, #10B981);
+}
+
+.metric-icon {
+  font-size: 2.2em;
+  min-width: 50px;
+  text-align: center;
+}
+
+.metric-content h3 {
+  margin: 0 0 5px 0;
+  font-size: 0.85em;
+  opacity: 0.9;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.metric-value {
+  margin: 0;
+  font-size: 1.6em;
+  font-weight: 700;
+}
+
+.metric-value-small {
+  margin: 5px 0 0 0;
+  font-size: 0.95em;
+  font-weight: 600;
+}
+
+.metric-sub {
+  margin: 0;
+  font-size: 0.9em;
+  opacity: 0.95;
+}
+
+/* Analytics Grid */
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+  gap: 25px;
+}
+
+.chart-box {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.chart-box h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #2c3e50;
+  font-size: 1.3em;
+  border-bottom: 2px solid #ecf0f1;
+  padding-bottom: 12px;
+}
+
+.chart-box.full-width {
+  grid-column: 1 / -1;
+}
+
+/* Table Container */
+.table-scroll {
+  overflow-x: auto;
+  border-radius: 8px;
+}
+
+.clients-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  font-size: 0.95em;
+}
+
+.clients-table thead {
+  background: linear-gradient(135deg, #2E86AB, #1B5E7A);
+  color: white;
+}
+
+.clients-table th {
+  padding: 15px 12px;
+  text-align: left;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8em;
+  letter-spacing: 0.5px;
+}
+
+.clients-table td {
+  padding: 12px 12px;
+  border-bottom: 1px solid #ecf0f1;
+  color: #2c3e50;
+}
+
+.clients-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.clients-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+/* Tiers */
+.clients-table tr.tier-vip {
+  background: rgba(212, 175, 55, 0.05);
+  border-left: 4px solid #D4AF37;
+}
+
+.clients-table tr.tier-premium {
+  background: rgba(192, 192, 192, 0.05);
+  border-left: 4px solid #C0C0C0;
+}
+
+.clients-table tr.tier-regular {
+  border-left: 4px solid #95A5A6;
+}
+
+.clients-table tr.tier-new {
+  border-left: 4px solid #BDC3C7;
+}
+
+.ranking-number {
+  font-weight: 700;
+  color: #3498db;
+  font-size: 1.1em;
+}
+
+.client-name {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.clients-table .center {
+  text-align: center;
+}
+
+.clients-table .amount {
+  text-align: right;
+  font-weight: 600;
+  color: #27ae60;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .clients-analytics {
+    padding: 15px;
+  }
+
+  .analytics-header h1 {
+    font-size: 1.8em;
+  }
+
+  .metrics-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+  }
+
+  .metric-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 15px;
+  }
+
+  .metric-icon {
+    font-size: 1.8em;
+    min-width: auto;
+  }
+
+  .metric-content h3 {
+    font-size: 0.75em;
+  }
+
+  .metric-value {
+    font-size: 1.3em;
+  }
+
+  .analytics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-box.full-width {
+    grid-column: 1;
+  }
+
+  .clients-table th,
+  .clients-table td {
+    padding: 8px 10px;
+    font-size: 0.85em;
+  }
+}
+
+@media (max-width: 500px) {
+  .clients-analytics {
+    padding: 10px;
+  }
+
+  .analytics-header h1 {
+    font-size: 1.4em;
+  }
+
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .metric-value {
+    font-size: 1.2em;
+  }
+
+  .clients-table th:nth-child(n+4),
+  .clients-table td:nth-child(n+4) {
+    display: none;
+  }
+
+  .clients-table th:nth-child(2)::after,
+  .clients-table td:nth-child(2)::after {
+    content: "";
+  }
+}
