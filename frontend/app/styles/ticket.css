@@ -1,0 +1,182 @@
+/* 🟢 src/styles/ticket.css 
+    Propósito: Estilos específicos para la vista del Ticket de Compra.
+*/
+
+.ticket-page-container {
+    padding: 0 20px; 
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* 🟥 CLASE CONTENEDORA PRINCIPAL DEL TICKET (ticket-content) */
+.ticket-content { 
+    /* MODIFICADO: Estilo visual de ticket impreso */
+    background-color: var(--color-fondo-base); /* Fondo blanco limpio */
+    width: 90%;
+    max-width: 400px; /* Estrecho como un recibo real */
+    margin: 60px auto;
+    padding: 40px 30px; /* Padding ajustado */
+    border-radius: 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    border: 1px solid var(--color-borde);
+    font-family: 'Inter', monospace; /* Fuente Inter para consistencia */
+    color: var(--color-texto-principal);
+    line-height: 1.6;
+}
+
+/* --- SECCIÓN ENCABEZADO Y TÍTULOS --- */
+
+.ticket-header {
+    text-align: center;
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.ticket-logo {
+    text-align: center;
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--color-borde); /* Separador de guiones */
+}
+
+/* --- SECCIÓN DETALLES DE USUARIO Y TRANSACCIÓN --- */
+
+.ticket-details-user p {
+    margin: 6px 0;
+    font-size: 0.9em;
+}
+.ticket-details-user {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--color-borde);
+}
+
+
+/* --- SECCIÓN DETALLE DE PRODUCTOS --- */
+
+.productos-titulo {
+    text-align: center;
+    margin: 30px 0 15px;
+    font-size: 0.95em;
+}
+
+.detalle-productos {
+    border-top: 1px solid var(--color-borde);
+    padding-top: 15px;
+    margin-bottom: 15px;
+}
+
+/* Estilo para las filas de detalle (Productos) */
+.producto-linea {
+    margin: 12px 0;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 0.9em;
+}
+
+.producto-nombre {
+    font-weight: 600;
+}
+
+/* --- SECCIÓN TOTALES Y FINAL --- */
+
+.ticket-totals p {
+    margin: 12px 0;
+    display: flex;
+    justify-content: space-between;
+    font-size: 1em;
+}
+
+.total-final {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2em; /* Más grande y destacado */
+    font-weight: bold;
+    padding-top: 15px;
+    margin-top: 15px;
+    border-top: 1px solid var(--color-borde); /* Línea de separación sólida para el total */
+    color: var(--color-texto-principal);
+}
+
+.agradecimiento {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 0.9em;
+}
+
+
+.alinear-derecha {
+    text-align: right;
+    /* Esto es importante para que el precio no envuelva el texto */
+    white-space: nowrap; 
+}
+
+/* BOTÓN DE NAVEGACIÓN */
+.volver-catalogo-btn {
+    display: block;
+    width: 100%;
+    margin: 40px auto 0;
+    padding: 16px 0;
+    text-align: center;
+    background-color: var(--color-acento);
+    color: var(--color-fondo-base);
+    border: 1px solid var(--color-borde);
+    border-radius: 0;
+    font-size: 16px;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+    text-decoration: none;
+    transition: opacity 0.3s;
+}
+
+.volver-catalogo-btn:hover {
+    opacity: 0.9;
+}
+
+.ticket-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.print-btn {
+    background-color: var(--color-acento);
+    border: 1px solid var(--color-borde);
+    border-radius: 0;
+    padding: 12px 16px;
+    color: var(--color-fondo-base);
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+}
+
+.print-btn:hover {
+    opacity: 0.9;
+}
+
+@media print {
+    body {
+        background: white;
+    }
+
+    .ticket-page-container {
+        max-width: none;
+        padding: 0;
+    }
+
+    .ticket-content {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        box-shadow: none;
+        border: none;
+    }
+
+    .ticket-actions {
+        display: none;
+    }
+}

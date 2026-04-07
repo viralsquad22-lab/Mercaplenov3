@@ -1,0 +1,233 @@
+/* 🟢 src/styles/adminDashboard.css 
+   Propósito: Estilos específicos para el Dashboard de Administración.
+*/
+
+.ops-shell {
+  min-height: calc(100vh - 76px);
+  padding: 32px 24px 48px;
+  background: var(--color-fondo-base);
+  overflow-x: hidden;
+}
+
+.ops-wrap {
+  width: min(1080px, 100%);
+  margin: 0 auto;
+  display: grid;
+  gap: 24px;
+  font-family: 'Inter', sans-serif;
+  color: var(--color-texto-principal);
+}
+
+.ops-header-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: flex-start;
+  background: var(--color-fondo-base);
+  border: 1px solid var(--color-borde);
+  border-radius: 0;
+  padding: 24px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.ops-overline {
+  display: inline-block;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-texto-secundario);
+  margin-bottom: 8px;
+}
+
+.ops-header-card h1 {
+  margin: 0;
+  font-size: clamp(26px, 4vw, 34px);
+  line-height: 1.1;
+  font-family: 'Inter', sans-serif;
+}
+
+.ops-header-card p {
+  margin: 12px 0 0;
+  color: var(--color-texto-secundario);
+}
+
+.ops-header-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+.ops-role-pill {
+  font-size: 12px;
+  font-weight: 800;
+  padding: 8px 12px;
+  border-radius: 0;
+  border: 1px solid var(--color-borde);
+  background: var(--color-secundario);
+  color: var(--color-texto-principal);
+  white-space: nowrap;
+}
+
+.ops-role-pill.is-admin {
+  background: var(--color-secundario);
+  color: var(--color-acento);
+  border-color: var(--color-acento);
+}
+
+.ops-role-pill.is-employee {
+  background: var(--color-secundario);
+  color: var(--color-texto-principal);
+  border-color: var(--color-borde);
+}
+
+.ops-logout-btn {
+  background: var(--color-acento);
+  color: var(--color-fondo-base);
+  border: 1px solid var(--color-borde);
+  border-radius: 0;
+  padding: 12px 16px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+}
+
+.ops-logout-btn:hover {
+  opacity: 0.9;
+}
+
+.ops-section {
+  background: var(--color-fondo-base);
+  border: 1px solid var(--color-borde);
+  border-radius: 0;
+  padding: 24px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.ops-section h2 {
+  margin: 0 0 16px;
+  font-size: 20px;
+  font-family: 'Inter', sans-serif;
+}
+
+.ops-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+
+.module-card {
+  border: 1px solid var(--color-borde);
+  border-radius: 0;
+  padding: 20px;
+  display: grid;
+  gap: 12px;
+  background: var(--color-fondo-base);
+  min-width: 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.module-card.tone-inventory {
+  border-left: 4px solid var(--color-acento);
+}
+
+.module-card.tone-users {
+  border-left: 4px solid var(--color-acento);
+}
+
+.module-card.tone-dash {
+  border-left: 4px solid #2ecc71;
+}
+
+.module-card.tone-clients {
+  border-left: 4px solid #3498db;
+}
+
+.module-card.tone-proveedores {
+  border-left: 4px solid #9b59b6;
+}
+
+.module-card.tone-promociones {
+  border-left: 4px solid #e74c3c;
+}
+
+.module-card.tone-movimientos {
+  border-left: 4px solid #1abc9c;
+}
+
+.module-card.tone-reports {
+  border-left: 4px solid var(--color-exito);
+}
+
+.module-top {
+  display: grid;
+  gap: 8px;
+}
+
+.module-code {
+  width: fit-content;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--color-texto-secundario);
+  background: var(--color-secundario);
+  border-radius: 0;
+  padding: 6px 8px;
+}
+
+.module-top h3 {
+  margin: 0;
+  font-size: 23px;
+  line-height: 1.15;
+  font-family: 'Inter', sans-serif;
+}
+
+.module-card p {
+  margin: 0;
+  color: var(--color-texto-secundario);
+  line-height: 1.35;
+}
+
+.module-btn {
+  margin-top: 8px;
+  border: 1px solid var(--color-borde);
+  border-radius: 0;
+  padding: 12px 16px;
+  background: var(--color-acento);
+  color: var(--color-fondo-base);
+  font-weight: 700;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+}
+
+.module-btn:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 760px) {
+  .ops-shell {
+    padding: 14px 10px 24px;
+  }
+
+  .ops-header-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ops-header-meta {
+    align-items: flex-start;
+  }
+
+  .ops-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .module-top h3 {
+    font-size: 21px;
+  }
+
+  .ops-logout-btn,
+  .module-btn {
+    width: 100%;
+  }
+}
