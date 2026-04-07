@@ -70,7 +70,11 @@ function TicketPage() {
     <div className="ticket-page-container">
         <div className="ticket-content">
             <h2 className="ticket-header">Ticket de Compra Electrónico</h2>
+<<<<<<< HEAD
             <p className="ticket-logo">PORTAL #2</p>
+=======
+            <p className="ticket-logo">MERCAPLENO</p>
+>>>>>>> 5967deb883b21e288aeaf9f1a8fa0591b1892be1
 
             <div className="ticket-details-user">
                 <p><strong>Nombre:</strong> {ticketData.name}</p>

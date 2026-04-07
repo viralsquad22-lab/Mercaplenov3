@@ -111,6 +111,7 @@ export default function UsuarioC() {
   const editar = (u) => {
     setEditId(u.id);
     setForm({
+<<<<<<< HEAD
       nombre: u.nombre || "",
       apellido: u.apellido || "",
       email: u.email || "",
@@ -120,6 +121,17 @@ export default function UsuarioC() {
       id_rol: String(u.id_rol || "3"),
       id_tipo_identificacion: String(u.id_tipo_identificacion || "1"),
       numero_identificacion: u.numero_identificacion || ""
+=======
+      nombre: u.nombre,
+      apellido: u.apellido,
+      email: u.email,
+      password: "",
+      direccion: u.direccion,
+      fecha_nacimiento: u.fecha_nacimiento?.split("T")[0] || "",
+      id_rol: String(u.id_rol),
+      id_tipo_identificacion: String(u.id_tipo_identificacion),
+      numero_identificacion: u.numero_identificacion
+>>>>>>> 5967deb883b21e288aeaf9f1a8fa0591b1892be1
     });
     setMostrar(true);
   };

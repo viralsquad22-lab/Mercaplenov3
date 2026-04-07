@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 import React, { useEffect, useState } from "react";
+=======
+﻿import React, { useEffect, useState } from "react";
+>>>>>>> 5967deb883b21e288aeaf9f1a8fa0591b1892be1
 import "../styles/Lista_productos.css";
 import { resolveImageUrl, FALLBACK_IMAGE } from "../lib/services/imageUtils";
 import { httpRequest } from "../lib/api/httpClient";
@@ -283,7 +287,11 @@ const handleUpdateSubmit = async (productoActualizado) => {
         <div className="top-left">
           <div className="logo-wrap">
             <div className="logo-circle">M</div>
+<<<<<<< HEAD
             <div className="brand">Portal #2</div>
+=======
+            <div className="brand">Mercapleno</div>
+>>>>>>> 5967deb883b21e288aeaf9f1a8fa0591b1892be1
           </div>
         </div>
         <div className="top-right" />

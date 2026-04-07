@@ -299,6 +299,7 @@ app.post("/api/auth/reset-password", (req, res) => {
   return sendJson(res, { message: "Contraseña restablecida." });
 });
 
+<<<<<<< HEAD
 // ENDPOINTS CRUD - ADMIN USERS
 app.get("/api/admin/users", async (req, res) => {
   try {
@@ -381,6 +382,8 @@ app.delete("/api/admin/users/:id", async (req, res) => {
   }
 });
 
+=======
+>>>>>>> 5967deb883b21e288aeaf9f1a8fa0591b1892be1
 // ENDPOINTS CRUD - PROVEEDORES
 app.get("/api/proveedores", async (req, res) => {
   try {
@@ -836,6 +839,15 @@ app.post("/api/sales/orders", async (req, res) => {
     return sendError(res, "Error al crear orden.", 500);
   }
 });
+<<<<<<< HEAD
+=======
+  } catch (error) {
+    console.error("Error en POST /api/sales/orders:", error);
+    return sendError(res, "Error al crear orden.", 500);
+  }
+});
+
+>>>>>>> 5967deb883b21e288aeaf9f1a8fa0591b1892be1
 // Endpoints adicionales para productos
 app.get("/api/productos/:id", async (req, res) => {
   const { id } = req.params;

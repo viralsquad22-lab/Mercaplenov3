@@ -39,7 +39,11 @@ function Header() {
           <div className="logo-container" onClick={() => navigate('/')} style={{cursor: 'pointer'}}>
             <div className="logo-icon">📦</div>
             <div className="logo-text">
+<<<<<<< HEAD
               <h1>Portal #2</h1>
+=======
+              <h1>Mercapleno</h1>
+>>>>>>> 5967deb883b21e288aeaf9f1a8fa0591b1892be1
               {isAdmin && <span className="admin-badge">👨‍💼 Admin</span>}
             </div>
           </div>

@@ -117,6 +117,7 @@
 .modal-overlay {
   position: fixed;
   inset: 0;
+<<<<<<< HEAD
   background: rgba(15, 23, 42, 0.6);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
@@ -130,10 +131,17 @@
 @keyframes fadeIn {
   from { opacity: 0; }
   to { opacity: 1; }
+=======
+  background: rgba(0,0,0,.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+>>>>>>> 5967deb883b21e288aeaf9f1a8fa0591b1892be1
 }
 
 .modal-content {
   background: var(--color-fondo-base);
+<<<<<<< HEAD
   border-radius: 16px;
   width: 600px;
   max-width: 95vw;
@@ -282,4 +290,11 @@
 .btn-cancelar:hover {
   background: rgba(0, 0, 0, 0.05);
   color: var(--color-texto-principal);
+=======
+  border-radius: 0;
+  width: 500px;
+  padding: 30px;
+  border: 1px solid var(--color-borde);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+>>>>>>> 5967deb883b21e288aeaf9f1a8fa0591b1892be1
 }
